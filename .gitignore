@@ -1,0 +1,11 @@
+data/
+outputs/
+venv/
+.venv/
+.env
+.env.*
+*.csv
+__pycache__/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+.pytest_cache/
